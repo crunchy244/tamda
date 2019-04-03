@@ -1,10 +1,31 @@
 {
-  "name": "fp",
+  "name": "tamda",
   "version": "1.0.0",
-  "description": "TypeScript functional programming",
+  "description": "Practical functional programming library for TypeScript",
   "author": "crunchy244 <18623773+crunchy244@users.noreply.github.com>",
   "license": "MIT",
-  "private": true,
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crunchy244/tamda.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crunchy244/tamda/issues"
+  },
+  "homepage": "https://github.com/crunchy244/tamda#readme",
+  "keywords": [
+    "typescript",
+    "functional",
+    "programming",
+    "fp",
+    "ramda",
+    "lodash",
+    "underscore",
+    "ts-fp"
+  ],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "lint": "tslint src/**/*.ts --fix",
