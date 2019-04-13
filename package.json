@@ -1,6 +1,6 @@
 {
   "name": "tamda",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Practical functional programming library for TypeScript",
   "author": "crunchy244 <18623773+crunchy244@users.noreply.github.com>",
   "license": "MIT",
