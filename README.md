@@ -1,4 +1,4 @@
-# Tamda ~ [![Build Status](https://img.shields.io/travis/crunchy244/tamda.svg?logo=travis)](https://travis-ci.org/crunchy244/tamda) [![Coverage Status](https://codecov.io/gh/crunchy244/tamda/branch/master/graph/badge.svg)](https://codecov.io/gh/crunchy244/tamda) [![npm version](https://img.shields.io/npm/v/tamda.svg?logo=npm)](https://www.npmjs.com/package/tamda) [![dependencies](https://img.shields.io/david/crunchy244/tamda.svg)](https://david-dm.org/crunchy244/tamda)
+# Tamda ~ [![Build Status](https://img.shields.io/travis/crunchy244/tamda.svg?logo=travis)](https://travis-ci.org/crunchy244/tamda) [![Coverage Status](https://codecov.io/gh/crunchy244/tamda/branch/master/graph/badge.svg)](https://codecov.io/gh/crunchy244/tamda) [![npm version](https://img.shields.io/npm/v/tamda.svg?logo=npm)](https://www.npmjs.com/package/tamda) [![size](https://badgen.net/bundlephobia/minzip/tamda)](https://bundlephobia.com/result?p=tamda) [![dependencies](https://badgen.net/bundlephobia/dependency-count/tamda)](https://bundlephobia.com/result?p=tamda)
 
 Practical functional programming library for TypeScript
 
@@ -53,7 +53,7 @@ const data = [
   { type: 'imperative', name: 'for' },
 ];
 
-groupBy(data, d => d.type);
+groupBy(data, (d) => d.type);
 // {
 //   functional: [
 //     { type: 'functional', name: 'groupBy' },
@@ -81,7 +81,7 @@ const doubleSumUniqueOdds = pipe(
   filter((n: number) => n % 2),
   unique(),
   sum(),
-  map(n => n * 2) // infers the rest
+  map((n) => n * 2) // infers the rest
 );
 
 doubleSumUniqueOdds(data);
@@ -93,15 +93,9 @@ You can also inline pipe execution with `use`, which will infer the type beforeh
 ```typescript
 import { concat, not, pipe, pluck, reduceWhile, tap, use } from 'tamda';
 
-const data = [
-  { amount: 5 },
-  { amount: 4 },
-];
+const data = [{ amount: 5 }, { amount: 4 }];
 
-const moreData = [
-  { amount: 3 },
-  { amount: 2 },
-];
+const moreData = [{ amount: 3 }, { amount: 2 }];
 
 const hasEnough = (total: number) => total > 10;
 const accumulate = pipe(
